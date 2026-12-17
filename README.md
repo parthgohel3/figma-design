@@ -23,3 +23,9 @@ The prototype is wired up: nav links and buttons scroll to their sections, cards
 
 - Contact email (placeholder), Upwork link and the résumé PDF button.
 - Real cover images for the project cards (they are colour blocks with initials for now).
+
+## pdf
+
+`pdf/Parth-Gohel-Portfolio.pdf` is the same portfolio as a 7-page, 16:9 PDF for presenting or sending. Its nav links jump between pages.
+
+To rebuild it after editing `pdf/portfolio.html`, run `node pdf/render.js` (needs Playwright).
